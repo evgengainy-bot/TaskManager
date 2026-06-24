@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>PactNet.Output.Xunit</name>
+    </assembly>
+    <members>
+        <member name="T:PactNet.Output.Xunit.XunitOutput">
+            <summary>
+            Output to an xUnit test output helper
+            </summary>
+        </member>
+        <member name="M:PactNet.Output.Xunit.XunitOutput.#ctor(Xunit.Abstractions.ITestOutputHelper)">
+            <summary>
+            Initialises a new instance of the <see cref="T:PactNet.Output.Xunit.XunitOutput"/> class.
+            </summary>
+            <param name="output">xUnit test output helper</param>
+        </member>
+        <member name="M:PactNet.Output.Xunit.XunitOutput.WriteLine(System.String)">
+            <summary>
+            Write a line to the output
+            </summary>
+            <param name="line">Line to write</param>
+        </member>
+    </members>
+</doc>

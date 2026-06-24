@@ -1,0 +1,225 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5DA894F6-3E82-44CD-8256-A129FA018EB2}|TaskManager.Tests\\TaskManager.Tests.csproj|C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\taskmanager.tests\\simpletests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DA894F6-3E82-44CD-8256-A129FA018EB2}|TaskManager.Tests\\TaskManager.Tests.csproj|solutionrelative:taskmanager.tests\\simpletests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4704BB6F-EA92-4330-ADDB-26C390B256D2}|TaskManager.Core\\TaskManager.Core.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\taskmanager\\taskmanager.core\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4704BB6F-EA92-4330-ADDB-26C390B256D2}|TaskManager.Core\\TaskManager.Core.csproj|solutionrelative:taskmanager.core\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4704BB6F-EA92-4330-ADDB-26C390B256D2}|TaskManager.Core\\TaskManager.Core.csproj|C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\taskmanager.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4704BB6F-EA92-4330-ADDB-26C390B256D2}|TaskManager.Core\\TaskManager.Core.csproj|solutionrelative:taskmanager.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4704BB6F-EA92-4330-ADDB-26C390B256D2}|TaskManager.Core\\TaskManager.Core.csproj|c:\\users\\evgen\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\taskmanager\\taskmanager.core\\services\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4704BB6F-EA92-4330-ADDB-26C390B256D2}|TaskManager.Core\\TaskManager.Core.csproj|solutionrelative:taskmanager.core\\services\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4704BB6F-EA92-4330-ADDB-26C390B256D2}|TaskManager.Core\\TaskManager.Core.csproj|C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\taskmanager.core\\services\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4704BB6F-EA92-4330-ADDB-26C390B256D2}|TaskManager.Core\\TaskManager.Core.csproj|solutionrelative:taskmanager.core\\services\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4704BB6F-EA92-4330-ADDB-26C390B256D2}|TaskManager.Core\\TaskManager.Core.csproj|C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\taskmanager.core\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4704BB6F-EA92-4330-ADDB-26C390B256D2}|TaskManager.Core\\TaskManager.Core.csproj|solutionrelative:taskmanager.core\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38ACBCF0-167F-493A-80C0-84FCA1904731}|TaskManager.WPF\\TaskManager.WPF.csproj|C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\taskmanager.wpf\\converters\\prioritytocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38ACBCF0-167F-493A-80C0-84FCA1904731}|TaskManager.WPF\\TaskManager.WPF.csproj|solutionrelative:taskmanager.wpf\\converters\\prioritytocolorconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38ACBCF0-167F-493A-80C0-84FCA1904731}|TaskManager.WPF\\TaskManager.WPF.csproj|C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\taskmanager.wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{38ACBCF0-167F-493A-80C0-84FCA1904731}|TaskManager.WPF\\TaskManager.WPF.csproj|solutionrelative:taskmanager.wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38ACBCF0-167F-493A-80C0-84FCA1904731}|TaskManager.WPF\\TaskManager.WPF.csproj|C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\taskmanager.wpf\\addedittaskwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{38ACBCF0-167F-493A-80C0-84FCA1904731}|TaskManager.WPF\\TaskManager.WPF.csproj|solutionrelative:taskmanager.wpf\\addedittaskwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38ACBCF0-167F-493A-80C0-84FCA1904731}|TaskManager.WPF\\TaskManager.WPF.csproj|C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\taskmanager.wpf\\addedittaskwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38ACBCF0-167F-493A-80C0-84FCA1904731}|TaskManager.WPF\\TaskManager.WPF.csproj|solutionrelative:taskmanager.wpf\\addedittaskwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38ACBCF0-167F-493A-80C0-84FCA1904731}|TaskManager.WPF\\TaskManager.WPF.csproj|C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\taskmanager.wpf\\converters\\booleantovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38ACBCF0-167F-493A-80C0-84FCA1904731}|TaskManager.WPF\\TaskManager.WPF.csproj|solutionrelative:taskmanager.wpf\\converters\\booleantovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38ACBCF0-167F-493A-80C0-84FCA1904731}|TaskManager.WPF\\TaskManager.WPF.csproj|C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\taskmanager.wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38ACBCF0-167F-493A-80C0-84FCA1904731}|TaskManager.WPF\\TaskManager.WPF.csproj|solutionrelative:taskmanager.wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 358,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.Core\\packages.config",
+              "RelativeDocumentMoniker": "TaskManager.Core\\packages.config",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.Core\\packages.config",
+              "RelativeToolTip": "TaskManager.Core\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-06-24T17:11:51.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SimpleTests.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.Tests\\SimpleTests.cs",
+              "RelativeDocumentMoniker": "TaskManager.Tests\\SimpleTests.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.Tests\\SimpleTests.cs",
+              "RelativeToolTip": "TaskManager.Tests\\SimpleTests.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAuwBgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T08:03:55.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddEditTaskWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.WPF\\AddEditTaskWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TaskManager.WPF\\AddEditTaskWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.WPF\\AddEditTaskWindow.xaml.cs",
+              "RelativeToolTip": "TaskManager.WPF\\AddEditTaskWindow.xaml.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAwFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T07:25:09.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddEditTaskWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.WPF\\AddEditTaskWindow.xaml",
+              "RelativeDocumentMoniker": "TaskManager.WPF\\AddEditTaskWindow.xaml",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.WPF\\AddEditTaskWindow.xaml",
+              "RelativeToolTip": "TaskManager.WPF\\AddEditTaskWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-24T07:24:52.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BooleanToVisibilityConverter.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.WPF\\Converters\\BooleanToVisibilityConverter.cs",
+              "RelativeDocumentMoniker": "TaskManager.WPF\\Converters\\BooleanToVisibilityConverter.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.WPF\\Converters\\BooleanToVisibilityConverter.cs",
+              "RelativeToolTip": "TaskManager.WPF\\Converters\\BooleanToVisibilityConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T07:24:02.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PriorityToColorConverter.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.WPF\\Converters\\PriorityToColorConverter.cs",
+              "RelativeDocumentMoniker": "TaskManager.WPF\\Converters\\PriorityToColorConverter.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.WPF\\Converters\\PriorityToColorConverter.cs",
+              "RelativeToolTip": "TaskManager.WPF\\Converters\\PriorityToColorConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T07:23:44.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.Core\\Services\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "TaskManager.Core\\Services\\TaskRepository.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.Core\\Services\\TaskRepository.cs",
+              "RelativeToolTip": "TaskManager.Core\\Services\\TaskRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T07:23:01.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ITaskRepository.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.Core\\Services\\ITaskRepository.cs",
+              "RelativeDocumentMoniker": "TaskManager.Core\\Services\\ITaskRepository.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.Core\\Services\\ITaskRepository.cs",
+              "RelativeToolTip": "TaskManager.Core\\Services\\ITaskRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T07:22:32.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.Core\\Models\\TaskItem.cs",
+              "RelativeDocumentMoniker": "TaskManager.Core\\Models\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.Core\\Models\\TaskItem.cs",
+              "RelativeToolTip": "TaskManager.Core\\Models\\TaskItem.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA0wBIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T07:22:10.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.WPF\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "TaskManager.WPF\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.WPF\\MainWindow.xaml",
+              "RelativeToolTip": "TaskManager.WPF\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-24T07:20:25.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.WPF\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TaskManager.WPF\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.WPF\\MainWindow.xaml.cs",
+              "RelativeToolTip": "TaskManager.WPF\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAmwJgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T07:20:24.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.Core\\Class1.cs",
+              "RelativeDocumentMoniker": "TaskManager.Core\\Class1.cs",
+              "ToolTip": "C:\\Users\\evgen\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManager\\TaskManager.Core\\Class1.cs",
+              "RelativeToolTip": "TaskManager.Core\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T07:19:46.331Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TaskManager.Core/TaskManager.Core.csproj" Id="4704bb6f-ea92-4330-addb-26c390b256d2" />
+  <Project Path="TaskManager.Tests/TaskManager.Tests.csproj" Id="5da894f6-3e82-44cd-8256-a129fa018eb2" />
+  <Project Path="TaskManager.WPF/TaskManager.WPF.csproj" Id="38acbcf0-167f-493a-80c0-84fca1904731" />
+</Solution>
